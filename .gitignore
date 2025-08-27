@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+
+# Environment variables
+.env*
+
+# Data, reports, and other generated or large files
+*.xlsx
+*.pbix
+*.zip
+*.csv
+*.html
+*.pptx
+analysis_output/
+dados_extraidos/
+reports/
+Entregaveis_Teste_Pnad_Covid/
+
+# Temporary files (e.g. from Microsoft Office)
+~$*
+
+# Configuration files that might contain secrets or local paths
+# If your log4j.properties is safe to commit, remove the line below.
+*.properties
